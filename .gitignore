@@ -1,0 +1,12 @@
+// 1/7/2026 AI-Tag
+// This was created with the help of Assistant, a Unity Artificial Intelligence product.
+
+/Temp/
+/Build/
+/obj/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+*.csproj
+*.sln
+*.userprefs
